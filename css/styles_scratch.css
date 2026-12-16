@@ -1,0 +1,44 @@
+.picture-container {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+.picture-container img {
+    width: 30%;
+    height: auto;
+}
+body {
+    font-family: arial, helvetica, sans-serif;
+    font-size: 13px;
+    color:maroon;
+    background-color: bisque;
+}   
+.title {
+    text-align: center;
+    font-size: 100px;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    box-sizing: border-box;
+    padding: 10px 15px;
+    font-size: 13px;
+    white-space: nowrap;
+}
+
+.left-links a,
+.right-links a {
+    margin: 0 3px;
+    text-decoration: none;
+}
+
+.left-links,
+.right-links {
+    display: flex;
+    align-items: center;
+    gap: 3px;
+}
